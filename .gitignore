@@ -1,0 +1,27 @@
+# ===== 构建输出 =====
+build/
+
+# ===== WorkBuddy 内部文件 =====
+.workbuddy/
+
+# ===== 编译中间产物 =====
+*.o
+*.d
+*.obj
+*.elf
+*.map
+*.list
+
+# ===== Python 缓存 =====
+__pycache__/
+*.pyc
+
+# ===== IDE / 编辑器 =====
+.vscode/
+*.swp
+*.swo
+*~
+
+# ===== 操作系统 =====
+.DS_Store
+Thumbs.db
