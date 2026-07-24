@@ -1,4 +1,12 @@
-# 面向 HM32F103A 的 UF2 引导加载程序（Bootloader）
+<!--
+ * @Author: 17688755391 64307907+17688755391@users.noreply.github.com
+ * @Date: 2026-07-15 19:56:09
+ * @LastEditors: 17688755391 64307907+17688755391@users.noreply.github.com
+ * @LastEditTime: 2026-07-24 11:54:31
+ * @FilePath: \MH32F103ABootloader\README.md
+ * @Description: 这是默认设置,请设置`customMade`, 打开koroFileHeader查看配置 进行设置: https://github.com/OBKoro1/koro1FileHeader/wiki/%E9%85%8D%E7%BD%AE
+-->
+# 面向 MH32F103A 的 UF2 引导加载程序（Bootloader）
 
 本项目最初基于 https://github.com/devanlai/dapboot 进行 fork，但已移除其 DFU 功能，
 改用支持 [UF2](https://github.com/Microsoft/uf2) 的 USB 大容量存储设备（U 盘）方式。
@@ -60,7 +68,7 @@
 
 ### 切换到引导加载程序
 
-引导加载程序可被配置为查找任意特征模式，但 HM32F103A 目标的默认行为是
+引导加载程序可被配置为查找任意特征模式，但 MH32F103A 目标的默认行为是
 在 RTC 备份寄存器中存放一个“魔法值（magic value）”。写入该魔法值后复位开发板，
 系统将运行引导加载程序，而非主应用程序。
 
